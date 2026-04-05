@@ -77,14 +77,14 @@
 <body>
     <div class="container">
         <h1>🛡️ TrustGuard Privacy Policy</h1>
-        <p class="subtitle">Last updated: March 2026</p>
-        <span class="badge">✓ No Data Collection</span>
+        <p class="subtitle">Last updated: April 2026</p>
+        <span class="badge">✓ Privacy First</span>
 
         <h2>1. Overview</h2>
         <p>TrustGuard ("the App") is developed by TrustEdge Labs. We are committed to protecting your privacy. This Privacy Policy explains how the App handles information when you use our services.</p>
 
         <div class="highlight">
-            <p><strong>TL;DR:</strong> TrustGuard does NOT collect, store, or transmit any personal data. Everything happens locally on your device.</p>
+            <p><strong>TL;DR:</strong> TrustGuard does not collect personal data. All core features operate locally on your device. We use Firebase Analytics solely to collect anonymous usage statistics to improve the app.</p>
         </div>
 
         <h2>2. Information We Do NOT Collect</h2>
@@ -92,7 +92,6 @@
         <ul>
             <li>Personal identification information (name, email, phone number)</li>
             <li>Device identifiers or advertising IDs</li>
-            <li>App usage data or analytics</li>
             <li>Location data</li>
             <li>Contacts, messages, or call logs</li>
             <li>Photos, videos, or files (recovered files stay on your device)</li>
@@ -109,15 +108,26 @@
             <li><strong>App Activity Monitoring:</strong> Uses Android's UsageStatsManager to display app activity data that is already available on your device.</li>
         </ul>
 
-        <h2>4. Internet Usage</h2>
-        <p>TrustGuard uses internet access exclusively for:</p>
+        <h2>4. Analytics Data</h2>
+        <p>TrustGuard uses Google Firebase Analytics to collect anonymous usage statistics for app improvement purposes. The following anonymous data may be collected:</p>
+        <ul>
+            <li>App usage statistics (screen views, session duration)</li>
+            <li>Device information (model, operating system version)</li>
+            <li>Approximate location (country/region level, derived from IP address)</li>
+            <li>App performance data</li>
+        </ul>
+        <p>This data is collected anonymously, is not used to identify you, and is used solely for app development purposes.</p>
+
+        <h2>5. Internet Usage</h2>
+        <p>TrustGuard uses internet access for:</p>
         <ul>
             <li><strong>Google Play Billing:</strong> To manage premium subscriptions through Google Play Store's official billing system. This connection is between your device and Google's servers only.</li>
             <li><strong>DNS Resolution:</strong> The local VPN service resolves DNS queries using Cloudflare (1.1.1.1) or Google (8.8.8.8) DNS servers for legitimate domain resolution.</li>
+            <li><strong>Firebase Analytics:</strong> To send anonymous usage statistics to Google's servers via encrypted connection (HTTPS).</li>
         </ul>
         <p>No personal data, app scan results, or device information is transmitted to TrustEdge Labs servers or any third party.</p>
 
-        <h2>5. Permissions Explained</h2>
+        <h2>6. Permissions Explained</h2>
         <ul>
             <li><strong>QUERY_ALL_PACKAGES:</strong> Required to scan and analyze all installed apps on your device.</li>
             <li><strong>INTERNET:</strong> Required for Google Play subscription management only.</li>
@@ -127,14 +137,15 @@
             <li><strong>POST_NOTIFICATIONS:</strong> Required to show VPN protection status notifications.</li>
         </ul>
 
-        <h2>6. Third-Party Services</h2>
-        <p>The only third-party service used is:</p>
+        <h2>7. Third-Party Services</h2>
+        <p>The third-party services used are:</p>
         <ul>
             <li><strong>Google Play Billing Library:</strong> For processing premium subscription purchases. Google's privacy policy applies to billing transactions: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+            <li><strong>Google Firebase Analytics:</strong> For collecting anonymous app usage statistics. Google's privacy policy applies: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
         </ul>
-        <p>TrustGuard does NOT use any analytics SDKs, advertising SDKs, crash reporting services, or social media SDKs.</p>
+        <p>TrustGuard does NOT use any advertising SDKs, crash reporting services, or social media SDKs.</p>
 
-        <h2>7. Data Storage</h2>
+        <h2>8. Data Storage</h2>
         <p>TrustGuard stores minimal preference data locally on your device using Android's SharedPreferences:</p>
         <ul>
             <li>Language preference</li>
@@ -144,13 +155,13 @@
         </ul>
         <p>This data is stored only on your device and is deleted when you uninstall the app.</p>
 
-        <h2>8. Children's Privacy</h2>
+        <h2>9. Children's Privacy</h2>
         <p>TrustGuard does not collect any personal information from anyone, including children under the age of 13. The App is safe for users of all ages.</p>
 
-        <h2>9. Changes to This Policy</h2>
+        <h2>10. Changes to This Policy</h2>
         <p>We may update this Privacy Policy from time to time. Any changes will be reflected with an updated "Last updated" date at the top of this page.</p>
 
-        <h2>10. Contact Us</h2>
+        <h2>11. Contact Us</h2>
         <p>If you have any questions about this Privacy Policy, please contact us at:</p>
         <p><strong>Email:</strong> <!-- YOUR EMAIL HERE --> privacy@trustedgelabs.com</p>
         <p><strong>Developer:</strong> TrustEdge Labs</p>

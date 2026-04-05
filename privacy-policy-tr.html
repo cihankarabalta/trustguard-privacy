@@ -77,14 +77,14 @@
 <body>
     <div class="container">
         <h1>🛡️ TrustGuard Gizlilik Politikası</h1>
-        <p class="subtitle">Son güncelleme: Mart 2026</p>
-        <span class="badge">✓ Veri Toplanmaz</span>
+        <p class="subtitle">Son güncelleme: Nisan 2026</p>
+        <span class="badge">✓ Gizlilik Öncelikli</span>
 
         <h2>1. Genel Bakış</h2>
         <p>TrustGuard ("Uygulama"), TrustEdge Labs tarafından geliştirilmiştir. Gizliliğinizi korumaya kararlıyız. Bu Gizlilik Politikası, hizmetlerimizi kullanırken Uygulamanın bilgileri nasıl işlediğini açıklamaktadır.</p>
 
         <div class="highlight">
-            <p><strong>Özet:</strong> TrustGuard hiçbir kişisel veriyi toplamaz, depolamaz veya iletmez. Her şey cihazınızda yerel olarak gerçekleşir.</p>
+            <p><strong>Özet:</strong> TrustGuard kişisel veri toplamaz. Tüm temel özellikler cihazınızda yerel olarak çalışır. Uygulamayı geliştirmek amacıyla yalnızca anonim kullanım istatistikleri toplamak için Firebase Analytics kullanmaktayız.</p>
         </div>
 
         <h2>2. Toplamadığımız Bilgiler</h2>
@@ -92,7 +92,6 @@
         <ul>
             <li>Kişisel kimlik bilgileri (ad, e-posta, telefon numarası)</li>
             <li>Cihaz tanımlayıcıları veya reklam kimlikleri</li>
-            <li>Uygulama kullanım verileri veya analitikler</li>
             <li>Konum verileri</li>
             <li>Kişiler, mesajlar veya arama kayıtları</li>
             <li>Fotoğraflar, videolar veya dosyalar (kurtarılan dosyalar cihazınızda kalır)</li>
@@ -109,15 +108,26 @@
             <li><strong>Uygulama Aktivite Takibi:</strong> Cihazınızda zaten mevcut olan uygulama aktivite verilerini görüntülemek için Android'in UsageStatsManager'ını kullanır.</li>
         </ul>
 
-        <h2>4. İnternet Kullanımı</h2>
-        <p>TrustGuard internet erişimini yalnızca şunlar için kullanır:</p>
+        <h2>4. Analiz Verileri</h2>
+        <p>TrustGuard, uygulamayı geliştirmek amacıyla anonim kullanım istatistikleri toplamak için Google Firebase Analytics kullanmaktadır. Aşağıdaki anonim veriler toplanabilir:</p>
+        <ul>
+            <li>Uygulama kullanım istatistikleri (ekran görüntülemeleri, oturum süreleri)</li>
+            <li>Cihaz bilgileri (model, işletim sistemi sürümü)</li>
+            <li>Yaklaşık konum (ülke/bölge düzeyinde, IP adresinden)</li>
+            <li>Uygulama performans verileri</li>
+        </ul>
+        <p>Bu veriler anonim olarak toplanır, kimliğinizi belirlemek için kullanılmaz ve yalnızca uygulama geliştirme amacıyla değerlendirilir.</p>
+
+        <h2>5. İnternet Kullanımı</h2>
+        <p>TrustGuard internet erişimini şunlar için kullanır:</p>
         <ul>
             <li><strong>Google Play Faturalandırma:</strong> Google Play Store'un resmi faturalandırma sistemi üzerinden premium abonelikleri yönetmek için. Bu bağlantı yalnızca cihazınız ile Google'ın sunucuları arasındadır.</li>
             <li><strong>DNS Çözümleme:</strong> Yerel VPN hizmeti, meşru alan adı çözümlemesi için Cloudflare (1.1.1.1) veya Google (8.8.8.8) DNS sunucularını kullanır.</li>
+            <li><strong>Firebase Analytics:</strong> Anonim kullanım istatistiklerini şifreli bağlantı (HTTPS) üzerinden Google sunucularına göndermek için.</li>
         </ul>
         <p>Kişisel veriler, uygulama tarama sonuçları veya cihaz bilgileri TrustEdge Labs sunucularına veya herhangi bir üçüncü tarafa iletilmez.</p>
 
-        <h2>5. İzinlerin Açıklaması</h2>
+        <h2>6. İzinlerin Açıklaması</h2>
         <ul>
             <li><strong>QUERY_ALL_PACKAGES:</strong> Cihazınızdaki tüm yüklü uygulamaları taramak ve analiz etmek için gereklidir.</li>
             <li><strong>INTERNET:</strong> Yalnızca Google Play abonelik yönetimi için gereklidir.</li>
@@ -127,14 +137,15 @@
             <li><strong>POST_NOTIFICATIONS:</strong> VPN koruma durumu bildirimlerini göstermek için gereklidir.</li>
         </ul>
 
-        <h2>6. Üçüncü Taraf Hizmetler</h2>
-        <p>Kullanılan tek üçüncü taraf hizmet:</p>
+        <h2>7. Üçüncü Taraf Hizmetler</h2>
+        <p>Kullanılan üçüncü taraf hizmetler:</p>
         <ul>
             <li><strong>Google Play Faturalandırma Kütüphanesi:</strong> Premium abonelik satın alımlarını işlemek için. Google'ın gizlilik politikası faturalandırma işlemleri için geçerlidir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
+            <li><strong>Google Firebase Analytics:</strong> Anonim uygulama kullanım istatistikleri toplamak için. Google'ın gizlilik politikası geçerlidir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
         </ul>
-        <p>TrustGuard hiçbir analitik SDK'sı, reklam SDK'sı, çökme raporlama hizmeti veya sosyal medya SDK'sı KULLANMAZ.</p>
+        <p>TrustGuard hiçbir reklam SDK'sı, çökme raporlama hizmeti veya sosyal medya SDK'sı KULLANMAZ.</p>
 
-        <h2>7. Veri Depolama</h2>
+        <h2>8. Veri Depolama</h2>
         <p>TrustGuard, Android'in SharedPreferences'ını kullanarak cihazınızda yerel olarak minimum tercih verisi depolar:</p>
         <ul>
             <li>Dil tercihi</li>
@@ -144,13 +155,13 @@
         </ul>
         <p>Bu veriler yalnızca cihazınızda depolanır ve uygulamayı kaldırdığınızda silinir.</p>
 
-        <h2>8. Çocukların Gizliliği</h2>
+        <h2>9. Çocukların Gizliliği</h2>
         <p>TrustGuard, 13 yaşın altındaki çocuklar dahil olmak üzere hiç kimseden kişisel bilgi toplamaz. Uygulama her yaştan kullanıcı için güvenlidir.</p>
 
-        <h2>9. Bu Politikadaki Değişiklikler</h2>
+        <h2>10. Bu Politikadaki Değişiklikler</h2>
         <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Herhangi bir değişiklik, bu sayfanın üst kısmındaki güncellenmiş "Son güncelleme" tarihi ile yansıtılacaktır.</p>
 
-        <h2>10. Bize Ulaşın</h2>
+        <h2>11. Bize Ulaşın</h2>
         <p>Bu Gizlilik Politikası hakkında sorularınız varsa, lütfen bizimle iletişime geçin:</p>
         <p><strong>E-posta:</strong> privacy@trustedgelabs.com</p>
         <p><strong>Geliştirici:</strong> TrustEdge Labs</p>
