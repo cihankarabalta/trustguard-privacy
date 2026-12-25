@@ -76,100 +76,71 @@
 </head>
 <body>
     <div class="container">
-        <h1>🛡️ TrustGuard Gizlilik Politikası</h1>
-        <p class="subtitle">Son güncelleme: Nisan 2026</p>
-        <span class="badge">✓ Gizlilik Öncelikli</span>
-
-        <h2>1. Genel Bakış</h2>
-        <p>TrustGuard ("Uygulama"), TrustEdge Labs tarafından geliştirilmiştir. Gizliliğinizi korumaya kararlıyız. Bu Gizlilik Politikası, hizmetlerimizi kullanırken Uygulamanın bilgileri nasıl işlediğini açıklamaktadır.</p>
+        <h1>Gizlilik Politikası</h1>
+        <p class="subtitle">Son güncelleme: Aralık 2026</p>
 
         <div class="highlight">
-            <p><strong>Özet:</strong> TrustGuard kişisel veri toplamaz. Tüm temel özellikler cihazınızda yerel olarak çalışır. Uygulamayı geliştirmek amacıyla yalnızca anonim kullanım istatistikleri toplamak için Firebase Analytics kullanmaktayız.</p>
+            <p><strong>Özet:</strong> TrustGuard kişisel veri toplamaz, hesap istemez, reklam ve analiz yazılımı içermez. Bütün incelemeler telefonunuzda yapılır. Telefondan çıkan tek şey, izleyici korumasını açtığınızda iletilen alan adı (DNS) sorgularıdır.</p>
         </div>
 
-        <h2>2. Toplamadığımız Bilgiler</h2>
-        <p>TrustGuard aşağıdakilerin hiçbirini toplamaz:</p>
+        <h2>1. Kim</h2>
+        <p>TrustGuard, TrustEdge Labs tarafından geliştirilen açık kaynaklı bir Android uygulamasıdır. İletişim: <a href="mailto:privacy@trustedgelabs.dev">privacy@trustedgelabs.dev</a></p>
+
+        <h2>2. Toplamadıklarımız</h2>
         <ul>
-            <li>Kişisel kimlik bilgileri (ad, e-posta, telefon numarası)</li>
-            <li>Cihaz tanımlayıcıları veya reklam kimlikleri</li>
-            <li>Konum verileri</li>
-            <li>Kişiler, mesajlar veya arama kayıtları</li>
-            <li>Fotoğraflar, videolar veya dosyalar (kurtarılan dosyalar cihazınızda kalır)</li>
-            <li>Tarama geçmişi veya DNS sorgu günlükleri</li>
+            <li>Ad, e-posta, telefon numarası gibi kimlik bilgileri</li>
+            <li>Cihaz ve reklam kimlikleri</li>
+            <li>Konum</li>
+            <li>Kişiler, mesajlar, arama kayıtları</li>
+            <li>Fotoğraf, video ve dosyalarınız</li>
+            <li>Yüklü uygulama listeniz, tarama sonuçları, çocuğunuzun kullanım süreleri</li>
+            <li>DNS sorgularınız veya gezinme geçmişiniz</li>
+        </ul>
+        <p>Uygulamada analiz, çökme raporlama, reklam veya sosyal medya yazılımı yoktur. Uygulama içi satın alma yoktur.</p>
+
+        <h2>3. Özellikler verinizi nasıl kullanır</h2>
+        <ul>
+            <li><strong>Güvenlik taraması ve uygulama izinleri:</strong> Yüklü uygulamaların izinlerini, bileşen adlarını, kurulum kaynağını ve son 7 günün kullanım olaylarını telefonda inceler. Sonuçlar telefondan çıkmaz.</li>
+            <li><strong>Aile Kalkanı:</strong> Hangi uygulamanın önde olduğuna bakarak ekran süresini sayar ve engelli uygulamaları kilitler. Çocuk profili, süreler ve olay günlüğü yalnızca bu telefonda tutulur; ebeveynin başka bir cihazına veya bir sunucuya gönderilmez. Aile Kalkanı etkinken sürekli bir bildirim gösterir, gizli çalışmaz.</li>
+            <li><strong>İzleyici koruması:</strong> Aşağıdaki 4. bölüme bakın.</li>
+            <li><strong>Şifreli kasa:</strong> Seçtiğiniz dosyaların şifreli kopyasını uygulamanın özel alanında saklar. Parolanız kaydedilmez; unutursanız dosyalar açılamaz.</li>
+            <li><strong>Dosya kurtarma:</strong> Telefonun çöp kutusundaki dosyaları listeler ve geri getirir. Dosyalar telefonda kalır.</li>
+            <li><strong>Wi-Fi, pil, depolama:</strong> Android'in sağladığı bilgileri ekranda gösterir.</li>
         </ul>
 
-        <h2>3. Uygulama Nasıl Çalışır</h2>
-        <p>TrustGuard'ın tüm özellikleri tamamen cihazınızda çalışır:</p>
+        <h2>4. İzleyici koruması ve VPN</h2>
+        <p>İzleyici korumasını açtığınızda TrustGuard, Android'in VpnService özelliğiyle telefonda yerel bir VPN arayüzü oluşturur.</p>
         <ul>
-            <li><strong>İzin Analizi:</strong> Android'in PackageManager API'sini kullanarak yüklü uygulama bilgilerini okur. Bu veriler yerel olarak işlenir ve asla iletilmez.</li>
-            <li><strong>Reklam ve Takipçi Engelleme:</strong> DNS isteklerini cihazınızda filtrelemek için yerel bir VPN hizmeti kullanır. Filtreleme amacıyla hiçbir DNS sorgusu harici sunuculara gönderilmez.</li>
-            <li><strong>Dosya Kurtarma:</strong> Kurtarılabilir dosyalar için cihazınızın yerel depolamasını tarar. Kurtarılan dosyalar cihazınızın depolamasına kaydedilir. Hiçbir dosya verisi cihazınızdan çıkmaz.</li>
-            <li><strong>Reklam Tehdit Tespiti:</strong> Yüklü uygulamaların izinlerini ve meta verilerini yerel olarak analiz eder. Hiçbir veri dışarıya gönderilmez.</li>
-            <li><strong>Uygulama Aktivite Takibi:</strong> Cihazınızda zaten mevcut olan uygulama aktivite verilerini görüntülemek için Android'in UsageStatsManager'ını kullanır.</li>
+            <li>Bu arayüze yalnızca alan adı (DNS) sorguları yönlendirilir. Web, uygulama ve diğer trafiğiniz VPN'den geçmez.</li>
+            <li>Uzak bir VPN sunucusu yoktur. Trafiğiniz tünellenmez, yönlendirilmez, değiştirilmez.</li>
+            <li>Engelleme listesindeki alan adları telefonda yanıtlanır.</li>
+            <li>Diğer sorgular değiştirilmeden bağlı olduğunuz ağın DNS sunucusuna iletilir. O yanıt vermezse Cloudflare (1.1.1.1) veya Quad9 (9.9.9.9) kullanılır. Bu durumda sorguladığınız alan adını o sağlayıcı görür; kendi gizlilik politikaları geçerlidir.</li>
+            <li>Sorgularınız TrustEdge Labs'e gönderilmez ve kaydedilmez. Telefonda yalnızca sayaçlar ve o gün en çok engellenen 20 alan adı tutulur.</li>
         </ul>
 
-        <h2>4. Analiz Verileri</h2>
-        <p>TrustGuard, uygulamayı geliştirmek amacıyla anonim kullanım istatistikleri toplamak için Google Firebase Analytics kullanmaktadır. Aşağıdaki anonim veriler toplanabilir:</p>
+        <h2>5. İzinler</h2>
         <ul>
-            <li>Uygulama kullanım istatistikleri (ekran görüntülemeleri, oturum süreleri)</li>
-            <li>Cihaz bilgileri (model, işletim sistemi sürümü)</li>
-            <li>Yaklaşık konum (ülke/bölge düzeyinde, IP adresinden)</li>
-            <li>Uygulama performans verileri</li>
-        </ul>
-        <p>Bu veriler anonim olarak toplanır, kimliğinizi belirlemek için kullanılmaz ve yalnızca uygulama geliştirme amacıyla değerlendirilir.</p>
-
-        <h2>5. İnternet Kullanımı</h2>
-        <p>TrustGuard internet erişimini şunlar için kullanır:</p>
-        <ul>
-            <li><strong>Google Play Faturalandırma:</strong> Google Play Store'un resmi faturalandırma sistemi üzerinden premium abonelikleri yönetmek için. Bu bağlantı yalnızca cihazınız ile Google'ın sunucuları arasındadır.</li>
-            <li><strong>DNS Çözümleme:</strong> Yerel VPN hizmeti, meşru alan adı çözümlemesi için Cloudflare (1.1.1.1) veya Google (8.8.8.8) DNS sunucularını kullanır.</li>
-            <li><strong>Firebase Analytics:</strong> Anonim kullanım istatistiklerini şifreli bağlantı (HTTPS) üzerinden Google sunucularına göndermek için.</li>
-        </ul>
-        <p>Kişisel veriler, uygulama tarama sonuçları veya cihaz bilgileri TrustEdge Labs sunucularına veya herhangi bir üçüncü tarafa iletilmez.</p>
-
-        <h2>6. İzinlerin Açıklaması</h2>
-        <ul>
-            <li><strong>QUERY_ALL_PACKAGES:</strong> Cihazınızdaki tüm yüklü uygulamaları taramak ve analiz etmek için gereklidir.</li>
-            <li><strong>INTERNET:</strong> Yalnızca Google Play abonelik yönetimi için gereklidir.</li>
-            <li><strong>VPN Hizmeti:</strong> DNS tabanlı reklam ve takipçi engelleme için yerel bir VPN tüneli oluşturmak amacıyla gereklidir. Hiçbir veri harici sunucular üzerinden yönlendirilmez.</li>
-            <li><strong>MANAGE_EXTERNAL_STORAGE:</strong> Cihazınızın depolamasından silinen dosyaları taramak ve kurtarmak için gereklidir.</li>
-            <li><strong>PACKAGE_USAGE_STATS:</strong> Uygulama aktivite verilerini (ön plan/arka plan süresi, ağ kullanımı) görüntülemek için gereklidir.</li>
-            <li><strong>POST_NOTIFICATIONS:</strong> VPN koruma durumu bildirimlerini göstermek için gereklidir.</li>
+            <li><strong>Tüm uygulamaları görme (QUERY_ALL_PACKAGES):</strong> Yüklü uygulamaları taramak için.</li>
+            <li><strong>Kullanım erişimi (PACKAGE_USAGE_STATS):</strong> Ekran süresini saymak ve kendiliğinden açılan uygulamaları bulmak için.</li>
+            <li><strong>Diğer uygulamaların üzerinde gösterme:</strong> Engellenen uygulamanın üstüne kilit ekranını getirmek için.</li>
+            <li><strong>VPN:</strong> 4. bölümde açıklanan yerel DNS filtresi için.</li>
+            <li><strong>İnternet:</strong> Yalnızca izleyici koruması açıkken DNS sorgularını iletmek için.</li>
+            <li><strong>Tüm dosyalara erişim ve medya izinleri:</strong> Çöp kutusundaki dosyaları geri getirmek için.</li>
+            <li><strong>Konum:</strong> Android, Wi-Fi ağ bilgisini okumak için bu izni şart koşar. Konumunuz kaydedilmez ve gönderilmez.</li>
+            <li><strong>Bildirimler:</strong> Koruma durumunu ve Aile Kalkanı uyarılarını göstermek için.</li>
+            <li><strong>Bildirim erişimi (isteğe bağlı):</strong> Açarsanız, reklam içerikli bildirimleri telefonda işaretlemek için bildirim metinleri okunur; hiçbir yere gönderilmez.</li>
+            <li><strong>Açılışta çalışma:</strong> Telefon yeniden başladığında açık olan korumaları geri getirmek için.</li>
         </ul>
 
-        <h2>7. Üçüncü Taraf Hizmetler</h2>
-        <p>Kullanılan üçüncü taraf hizmetler:</p>
-        <ul>
-            <li><strong>Google Play Faturalandırma Kütüphanesi:</strong> Premium abonelik satın alımlarını işlemek için. Google'ın gizlilik politikası faturalandırma işlemleri için geçerlidir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
-            <li><strong>Google Firebase Analytics:</strong> Anonim uygulama kullanım istatistikleri toplamak için. Google'ın gizlilik politikası geçerlidir: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
-        </ul>
-        <p>TrustGuard hiçbir reklam SDK'sı, çökme raporlama hizmeti veya sosyal medya SDK'sı KULLANMAZ.</p>
+        <h2>6. Verilerin saklanması ve silinmesi</h2>
+        <p>Ayarlar, ebeveyn PIN'inin özeti, çocuk profilleri, süreler, sayaçlar ve kasa dosyaları yalnızca telefonda, uygulamanın özel alanında durur ve bulut yedeğine dahil edilmez. Uygulamayı kaldırdığınızda veya Android ayarlarından verilerini temizlediğinizde tamamı silinir. Bizde saklanan bir veri olmadığı için silme talebi gerektiren bir kayıt da yoktur.</p>
 
-        <h2>8. Veri Depolama</h2>
-        <p>TrustGuard, Android'in SharedPreferences'ını kullanarak cihazınızda yerel olarak minimum tercih verisi depolar:</p>
-        <ul>
-            <li>Dil tercihi</li>
-            <li>Premium abonelik durumu</li>
-            <li>Ücretsiz kurtarma sayısı</li>
-            <li>VPN koruma açma/kapama durumu</li>
-        </ul>
-        <p>Bu veriler yalnızca cihazınızda depolanır ve uygulamayı kaldırdığınızda silinir.</p>
+        <h2>7. Çocuklar</h2>
+        <p>Aile Kalkanı, ebeveynin kendi çocuğunun telefonunda kurması içindir. Çocuğa ait hiçbir veri toplamayız veya iletmeyiz.</p>
 
-        <h2>9. Çocukların Gizliliği</h2>
-        <p>TrustGuard, 13 yaşın altındaki çocuklar dahil olmak üzere hiç kimseden kişisel bilgi toplamaz. Uygulama her yaştan kullanıcı için güvenlidir.</p>
+        <h2>8. Değişiklikler</h2>
+        <p>Bu politika değişirse bu sayfada yayımlanır ve üstteki tarih güncellenir.</p>
 
-        <h2>10. Bu Politikadaki Değişiklikler</h2>
-        <p>Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Herhangi bir değişiklik, bu sayfanın üst kısmındaki güncellenmiş "Son güncelleme" tarihi ile yansıtılacaktır.</p>
-
-        <h2>11. Bize Ulaşın</h2>
-        <p>Bu Gizlilik Politikası hakkında sorularınız varsa, lütfen bizimle iletişime geçin:</p>
-        <p><strong>E-posta:</strong> privacy@trustedgelabs.com</p>
-        <p><strong>Geliştirici:</strong> TrustEdge Labs</p>
-
-        <footer>
-            <p>© 2026 TrustEdge Labs. Tüm hakları saklıdır.</p>
-            <p style="margin-top: 8px;">TrustGuard — Şeffaflık yoluyla güven inşa ediyoruz.</p>
-        </footer>
     </div>
 </body>
 </html>
